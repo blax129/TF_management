@@ -215,6 +215,146 @@ html.home-root body .header-brand-group .home-mark-stack img {
   height: 44px;
 }
 
+html.home-root body .home-mark-stack.home-mark-stack--santa img.holiday-hat {
+  position: absolute;
+  inset: auto;
+  top: -10%;
+  left: 16%;
+  z-index: 2;
+  width: 72%;
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.25));
+  transform: rotate(7deg);
+}
+
+html.home-root body .ppm-page-loader__mark-stack {
+  width: 76px;
+  height: 76px;
+}
+
+html.home-root body .holiday-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2vw, 22px);
+  min-height: 62px;
+  max-height: 120px;
+  padding: 10px 18px;
+  overflow: hidden;
+  color: #FFFDF7;
+  text-align: start;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.1), transparent 62%),
+    linear-gradient(105deg, #08090B 0%, #164E50 50%, #08090B 100%);
+  border-top: 2px solid #A52B36;
+  border-bottom: 1px solid rgba(228, 194, 123, 0.6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: max-height 420ms ease, min-height 420ms ease, opacity 300ms ease, padding 420ms ease, border-width 420ms ease, visibility 0s linear 420ms;
+}
+
+html.home-root body .holiday-banner.is-dismissed {
+  min-height: 0;
+  max-height: 0;
+  padding-block: 0;
+  border-top-width: 0;
+  border-bottom-width: 0;
+  opacity: 0;
+  visibility: hidden;
+  box-shadow: none;
+}
+
+html.home-root body .holiday-banner__copy {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  max-width: 100%;
+  line-height: 1.35;
+}
+
+html.home-root body .holiday-banner__copy strong {
+  color: #F2D28A;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.025em;
+}
+
+html.home-root body .holiday-banner__copy span {
+  color: rgba(255, 253, 247, 0.94);
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+html.home-root body .holiday-banner__spark {
+  flex: 0 0 auto;
+  color: #F2D28A;
+  font-size: 1rem;
+  line-height: 1;
+  text-shadow: 0 0 12px rgba(242, 210, 138, 0.7);
+}
+
+html.home-root body .holiday-snow {
+  position: fixed;
+  z-index: 70;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+html.home-root body .holiday-snow__flake {
+  position: absolute;
+  top: -12vh;
+  left: var(--snow-left);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: var(--snow-size);
+  line-height: 1;
+  opacity: var(--snow-opacity);
+  text-shadow: 0 1px 3px rgba(17, 47, 50, 0.4);
+  animation: holiday-snowfall var(--snow-duration) linear var(--snow-delay) infinite;
+  will-change: transform;
+}
+
+@keyframes holiday-snowfall {
+  0% { transform: translate3d(0, -12vh, 0) rotate(0deg); }
+  100% { transform: translate3d(var(--snow-drift), 112vh, 0) rotate(270deg); }
+}
+
+@media (max-width: 640px) {
+  html.home-root body .holiday-banner {
+    min-height: 58px;
+    padding: 9px 13px;
+    gap: 9px;
+  }
+
+  html.home-root body .holiday-banner__copy {
+    gap: 3px 8px;
+  }
+
+  html.home-root body .holiday-banner__copy strong {
+    font-size: 0.84rem;
+  }
+
+  html.home-root body .holiday-banner__copy span {
+    font-size: 0.76rem;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.home-root body .holiday-snow {
+    display: none;
+  }
+}
+
 html.home-root body .home-mark-stack img {
   display: block;
 }

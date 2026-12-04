@@ -10,6 +10,18 @@
       fr: "Identifiants",
       ar: "البيانات"
     },
+    "Season's greetings": {
+      es: "Felices fiestas",
+      zh: "节日快乐",
+      fr: "Joyeuses fêtes",
+      ar: "أطيب التهاني بمناسبة الأعياد"
+    },
+    "Wishing you and your loved ones warmth, peace, and joy this holiday season.": {
+      es: "Les deseamos a usted y a sus seres queridos calidez, paz y alegría en estas fiestas.",
+      zh: "祝您和您的家人朋友在这个节日季温暖、平安、喜乐。",
+      fr: "Nous vous souhaitons, ainsi qu’à vos proches, chaleur, paix et joie en cette période des fêtes.",
+      ar: "نتمنى لكم ولأحبائكم الدفء والسلام والفرح في موسم الأعياد."
+    },
     "Company credentials": {
       es: "Credenciales de la empresa",
       zh: "公司资质",

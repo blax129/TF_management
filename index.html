@@ -56,8 +56,10 @@
 <body class="home-page">
   <div class="ppm-page-loader" id="ppmPageLoader" role="status" aria-live="polite" aria-label="Loading" hidden>
     <div class="ppm-page-loader__content">
-      <img class="ppm-page-loader__mark home-mark home-mark--on-dark" src="image/home-mark-on-dark.svg" alt="TenantFirst Management" width="76" height="76">
-      <img class="ppm-page-loader__mark home-mark home-mark--on-light" src="image/home-mark-on-light.svg" alt="" width="76" height="76">
+      <span class="home-mark-stack ppm-page-loader__mark-stack">
+        <img class="ppm-page-loader__mark home-mark home-mark--on-dark" src="image/home-mark-on-dark.svg" alt="TenantFirst Management" width="76" height="76">
+        <img class="ppm-page-loader__mark home-mark home-mark--on-light" src="image/home-mark-on-light.svg" alt="" width="76" height="76">
+      </span>
       <span class="ppm-page-loader__spinner" aria-hidden="true"></span>
     </div>
   </div>
@@ -85,9 +87,10 @@
     <div class="container header-inner">
       <div class="header-brand-group">
         <a href="#home" class="brand" aria-label="TenantFirst Management">
-          <span class="home-mark-stack">
+          <span class="home-mark-stack home-mark-stack--santa">
             <img src="image/home-mark-on-dark.svg" alt="" class="brand-mark home-mark home-mark--on-dark" width="48" height="48" decoding="async">
             <img src="image/home-mark-on-light.svg" alt="" class="brand-mark home-mark home-mark--on-light" width="48" height="48" decoding="async">
+            <img src="image/santa-hat.svg" alt="" class="holiday-hat" width="34" height="26" aria-hidden="true" decoding="async">
           </span>
         </a>
 
@@ -148,6 +151,14 @@
   </header>
 
   <main>
+    <aside class="holiday-banner" aria-label="Season's greetings">
+      <span class="holiday-banner__spark" aria-hidden="true">✦</span>
+      <div class="holiday-banner__copy">
+        <strong>Season's greetings</strong>
+        <span>Wishing you and your loved ones warmth, peace, and joy this holiday season.</span>
+      </div>
+      <span class="holiday-banner__spark" aria-hidden="true">✦</span>
+    </aside>
     <section class="hero profile-hero" id="about" aria-labelledby="hero-title">
       <div class="container">
         <div class="hero-copy-block">
@@ -857,9 +868,10 @@
             <span class="hero-title__name">TenantFirst</span>
             <span class="hero-title__role">Management</span>
           </p>
-          <span class="home-mark-stack contact-brand-mark">
+          <span class="home-mark-stack home-mark-stack--santa contact-brand-mark">
             <img src="image/home-mark-on-dark.svg" alt="" class="home-mark home-mark--on-dark" width="40" height="40" loading="lazy" decoding="async">
             <img src="image/home-mark-on-light.svg" alt="" class="home-mark home-mark--on-light" width="40" height="40" loading="lazy" decoding="async">
+            <img src="image/santa-hat.svg" alt="" class="holiday-hat" width="34" height="26" aria-hidden="true" loading="lazy" decoding="async">
           </span>
         </div>
         <div class="contact-affiliations">
@@ -893,5 +905,6 @@
   <script src="i18n-extensions.js"></script>
   <script src="i18n-apply-form.js"></script>
   <script src="script.js"></script>
+  <script src="holiday-effects.js"></script>
 </body>
 </html>

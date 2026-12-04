@@ -29,10 +29,25 @@
 }
 
 .ppm-page-loader__content {
+  position: relative;
   display: grid;
   justify-items: center;
   gap: 18px;
   padding: 24px;
+}
+
+.ppm-page-loader__content::after {
+  position: absolute;
+  z-index: 2;
+  top: 10px;
+  left: calc(50% - 28px);
+  width: 56px;
+  height: 42px;
+  background: url("image/santa-hat.svg") center / contain no-repeat;
+  content: "";
+  pointer-events: none;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.24));
+  transform: rotate(7deg);
 }
 
 .ppm-page-loader__mark {
