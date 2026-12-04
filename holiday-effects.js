@@ -2,6 +2,11 @@
   const banner = document.querySelector(".holiday-banner");
   if (!banner) return;
 
+  window.setTimeout(() => {
+    banner.classList.add("is-dismissed");
+    banner.setAttribute("aria-hidden", "true");
+  }, 7000);
+
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reducedMotion) return;
 
