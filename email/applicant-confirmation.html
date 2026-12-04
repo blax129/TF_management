@@ -12,16 +12,59 @@
       .email-title { font-size: 30px !important; }
       .email-id { font-size: 16px !important; }
     }
+
+    .email-watermark {
+      position: fixed;
+      z-index: 2;
+      top: 50%;
+      left: 50%;
+      width: 220px;
+      height: 220px;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      user-select: none;
+      opacity: 0.08;
+    }
+
+    @media only screen and (max-width: 480px) {
+      .email-watermark {
+        width: 150px !important;
+        height: 150px !important;
+      }
+    }
+
+    .email-watermark img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      outline: none;
+      pointer-events: none;
+    }
   </style>
+  <!--[if mso]>
+  <style>
+    .email-watermark { display:none !important; }
+  </style>
+  <![endif]-->
 </head>
 <body style="margin:0;padding:0;background-color:#F4F4F5;-webkit-text-size-adjust:100%;text-size-adjust:100%;">
   <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#F4F4F5;">
     Your rental application has been received. Application ID {{application_id}}.
   </div>
+  <div class="email-watermark" aria-hidden="true">
+    <img
+      src="https://tenantfirstmgt.com/image/email-mark.png"
+      width="220"
+      height="220"
+      alt=""
+      style="display:block;width:100%;height:100%;border:0;outline:none;pointer-events:none;"
+    >
+  </div>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#F4F4F5;margin:0;padding:0;">
     <tr>
       <td class="email-outer" align="center" style="padding:24px 12px;">
-        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;max-width:560px;background-color:#FFFFFF;border:1px solid #E4E4E8;border-radius:16px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="position:relative;z-index:1;width:100%;max-width:560px;background-color:#FFFFFF;border:1px solid #E4E4E8;border-radius:16px;">
           <tr>
             <td class="email-pad" align="center" style="padding:28px 20px 0 20px;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
               <p class="email-title" style="margin:0;font-size:34px;font-weight:500;letter-spacing:-0.018em;line-height:1.02;color:#17181C;">TenantFirst</p>
@@ -41,7 +84,7 @@
           </tr>
           <tr>
             <td class="email-pad" align="center" style="padding:16px 20px 22px 20px;">
-              <img src="https://tenantfirstmgt.com/image/email-mark.png" width="56" height="56" alt="TenantFirst Management" style="display:block;width:56px;height:56px;border:0;outline:none;">
+              <img src="https://tenantfirstmgt.com/image/logo.png" width="56" height="56" alt="TenantFirst Management" style="display:block !important;width:56px;height:56px;border:0;outline:none;animation:none !important;transform:none !important;position:static !important;">
             </td>
           </tr>
           <tr>
@@ -82,7 +125,7 @@
               </p>
               <p style="margin:0 0 4px 0;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#656773;">Phone</p>
               <p style="margin:0;font-size:15px;line-height:1.5;">
-                <a href="tel:+12082866794" style="color:#17181C;text-decoration:none;">+1 (208) 286-6794</a>
+                <a href="tel:+19542866794" style="color:#17181C;text-decoration:none;">+1 (954) 286-6794</a>
               </p>
             </td>
           </tr>

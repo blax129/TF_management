@@ -240,6 +240,12 @@ html.home-root body .ppm-page-loader__mark-stack {
 }
 
 html.home-root body .holiday-banner {
+  position: fixed;
+  top: calc(var(--home-header-bar) + env(safe-area-inset-top, 0px));
+  right: 0;
+  left: 0;
+  z-index: 75;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -329,6 +335,10 @@ html.home-root body .holiday-snow__flake {
 }
 
 @media (max-width: 640px) {
+  html.home-root body.home-page {
+    padding-top: calc(var(--home-header-bar) + 58px + env(safe-area-inset-top, 0px)) !important;
+  }
+
   html.home-root body .holiday-banner {
     min-height: 58px;
     padding: 9px 13px;
@@ -509,7 +519,7 @@ html.home-root body :focus-visible {
 }
 
 html.home-root body.home-page {
-  padding-top: calc(var(--home-header-bar) + env(safe-area-inset-top, 0px)) !important;
+  padding-top: calc(var(--home-header-bar) + 62px + env(safe-area-inset-top, 0px)) !important;
 }
 
 html.home-root body.apply-page,
