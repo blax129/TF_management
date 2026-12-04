@@ -65,6 +65,22 @@
   <script src="page-loader.js"></script>
   <script src="theme.js"></script>
 
+  <div class="ppm-watermark" aria-hidden="true">
+    <img class="home-mark home-mark--on-dark" src="image/home-mark-on-dark.svg" alt="">
+    <img class="home-mark home-mark--on-light" src="image/home-mark-on-light.svg" alt="">
+  </div>
+  <script>
+    (function () {
+      var watermark = document.querySelector(".ppm-watermark");
+      if (!watermark) return;
+      function updateWatermarkVisibility() {
+        watermark.classList.toggle("is-scrolled", window.scrollY > 220);
+      }
+      updateWatermarkVisibility();
+      window.addEventListener("scroll", updateWatermarkVisibility, { passive: true });
+    })();
+  </script>
+
   <header class="site-header" id="home">
     <div class="container header-inner">
       <div class="header-brand-group">

@@ -149,6 +149,59 @@ html.home-root body .home-mark-stack {
   line-height: 0;
 }
 
+/* Route-scoped flow-page watermark. It stays behind the UI and never captures input. */
+html.home-root body .ppm-watermark {
+  position: fixed;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: clamp(240px, 36vw, 460px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+  opacity: 0.1;
+}
+
+html.home-root body .ppm-watermark img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+html.home-root body .ppm-watermark .home-mark--on-light {
+  display: none;
+}
+
+html.home-root[data-theme="light"] body .ppm-watermark .home-mark--on-dark {
+  display: none;
+}
+
+html.home-root[data-theme="light"] body .ppm-watermark .home-mark--on-light {
+  display: block;
+}
+
+/* On the longer homepage, keep the mark as a quiet hero accent and fade it
+   away before it can compete with content, imagery, or calls to action. */
+html.home-root body.home-page .ppm-watermark {
+  width: clamp(220px, 30vw, 380px);
+  opacity: 0.04;
+  transition: opacity 350ms ease;
+}
+
+html.home-root body.home-page .ppm-watermark.is-scrolled {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.home-root body.home-page .ppm-watermark {
+    transition: none;
+  }
+}
+
 html.home-root body .header-brand-group .home-mark-stack {
   width: 44px;
   height: 44px;
